@@ -1,0 +1,94 @@
+# Archivos y directorios a ignorar en Git
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Datos grandes y temporales
+*.csv
+*.xlsx
+*.xls
+*.db
+*.sqlite
+*.pkl
+*.h5
+*.hdf5
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Outputs y resultados
+outputs/
+data/raw/
+data/processed/
+data/exports/
+data/stage/
+data/models/
+data/backups/
+data/cache/
+*.xlsx
+*.csv
+
+# Archivos temporales
+temp/
+tmp/
+*.tmp
+*.bak
+*.backup
+
+# Configuración local y secrets
+.env
+.env.local
+*.key
+*.pem
+config_local.py
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos grandes específicos del proyecto
+*.zip
+*.tar.gz
+*.rar
+
+# Sin embargo, mantener estructura de carpetas
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/exports/.gitkeep
+!logs/.gitkeep
+
